@@ -1,5 +1,6 @@
 # Expanding beyond the village
-...
+1. Acquiring new tiles
+2. Using new tiles
 
 # Building & upgrading tiles
 1. Resource production
