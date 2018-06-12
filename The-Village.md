@@ -1,3 +1,11 @@
+1. [Elected Leader](#elected-leader)
+2. Improving the village
+3. Keeping the Villagers Happy
+4. Religion
+5. Laws
+6. Growing the Village
+
+
 # Elected Leader
 1. Customisation
 	1. Banner
