@@ -1,5 +1,3 @@
-## The Map
-
 1. Expanding beyond the village
 2. Building & upgrading tiles
 	1. Resource production
