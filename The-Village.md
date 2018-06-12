@@ -1,5 +1,3 @@
-The Village
-
 1. Elected Leader
 	1. Customisation
 		1. Banner
