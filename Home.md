@@ -86,27 +86,27 @@ This wiki will include a breakdown of all the features an mechanics involved in 
 			1. Creating an oath
 			2. Maintaining the oath
 			3. Calling the banners
-3. Warfare
-	1. Local
-		1. Siege
-			1. Controlling catapults
-			2. Sabtotage
-			3. Leading a charge
-			4. Maintaining a long-term siege
-		2. Defence
-			1. Using prebuilt defences
-			2. Sallying out
-	2. Remote
-		1. Sending orders via messenger
-		2. Pillaging tiles
-		3. Travel time
-	3. Duel
-		1. If both players are local then it turns into a mad tapping war
-			1. multiplier based on army and defences
-			2. tug-of-war
-				1. winner receives bonus on the ticker
+	5. Warfare
+		1. Local
+			1. Siege
+				1. Controlling catapults
+				2. Sabtotage
+				3. Leading a charge
+				4. Maintaining a long-term siege
+			2. Defence
+				1. Using prebuilt defences
+				2. Sallying out
+		2. Remote
+			1. Sending orders via messenger
+			2. Pillaging tiles
+			3. Travel time
+		3. Duel
+			1. If both players are local then it turns into a mad tapping war
+				1. multiplier based on army and defences
+				2. tug-of-war
+					1. winner receives bonus on the ticker
 
-4. The Local Area
+3. The Local Area
 	1. Each tile has a corisponding real-world lat/lng
 	2. Multiplayer
 		1. Nearby Players
