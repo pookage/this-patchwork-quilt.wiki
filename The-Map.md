@@ -1,3 +1,9 @@
+1. [Expanding Beyond the Village](#expanding-beyond-the-village)
+2. [Building & Upgrading](#building-upgrading-tiles)
+3. [Creating Units](#creating-units)
+4. [Diplomacy](#diplomacy)
+5. [Warfare](#warfare)
+
 # Expanding beyond the village
 1. Acquiring new tiles
 2. Using new tiles
@@ -13,7 +19,6 @@
 		4. Upgrade to castle
 			1. Creates a military-only village
 			2. Must give ownership to one of your lords to manage
-
 3. Multi-tile vilage
 
 # Creating units
@@ -28,6 +33,7 @@
 3. Messengers
 	1. Explore local area to expand map
 	2. Can communicate with heads of other towns / villages
+
 # Diplomacy
 1. Peaceful
 	1. Trade with other villages
@@ -41,6 +47,7 @@
 	1. Creating an oath
 	2. Maintaining the oath
 	3. Calling the banners
+
 # Warfare
 1. Local
 	1. Siege
