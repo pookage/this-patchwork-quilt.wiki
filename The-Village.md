@@ -1,6 +1,6 @@
 1. [Elected Leader](#elected-leader)
 2. [Improving the village](#improving-the-village)
-3. [Keeping the Villagers Happy](#keeping-the-villagers-happy)
+3. [Keeping the Villagers Happy](#keeping-villagers-happy)
 4. [Religion](#religion)
 5. [Laws](#laws)
 6. [Growing the Village](#growing-the-village)
