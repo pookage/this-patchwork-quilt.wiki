@@ -1,9 +1,9 @@
 1. [Elected Leader](#elected-leader)
-2. Improving the village
-3. Keeping the Villagers Happy
-4. Religion
-5. Laws
-6. Growing the Village
+2. [Improving the village](#improving-the-village)
+3. [Keeping the Villagers Happy](#keeping-the-villagers-happy)
+4. [Religion](#religion)
+5. [Laws](#laws)
+6. [Growing the Village](#growing-the-village)
 
 
 # Elected Leader
