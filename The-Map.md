@@ -1,5 +1,5 @@
 1. [Expanding Beyond the Village](#expanding-beyond-the-village)
-2. [Building & Upgrading](#building-upgrading-tiles)
+2. [Building & Upgrading](#building--upgrading-tiles)
 3. [Creating Units](#creating-units)
 4. [Diplomacy](#diplomacy)
 5. [Warfare](#warfare)
