@@ -1,3 +1,6 @@
+1. [Real-World Geolocation](#real-world-geolocation)
+2. [Multiplayer](#multiplayer)
+
 # Real-world geolocation
 1. Each tile has a corresponding real-world lat/lng
 2. World divided up into tiles
