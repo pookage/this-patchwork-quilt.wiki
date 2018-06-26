@@ -4,6 +4,7 @@
 4. [Religion](#religion)
 5. [Laws](#laws)
 6. [Growing the Village](#growing-the-village)
+7. [Absence from the Game](#absence-from-the-game)
 
 
 # Elected Leader
@@ -52,3 +53,10 @@
 	1. Disease
 	2. Childbirth
 	3. Unrest
+# Absence from the Game
+1. Effects
+	1. Buildings decay & crumble
+	2. People leave the village
+2. Return
+	1. THE KING HAS RETURNED message
+	2. Rebuilding
